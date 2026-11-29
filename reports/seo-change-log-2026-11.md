@@ -1,5 +1,12 @@
 # SEO and visibility change log
 
+## 2026-11-29
+
+- **Repository verification:** Replaced the pnpm workspace's unresolved install-script prompts with explicit decisions: block `msw`'s unnecessary install script, allow `sharp` for Next image optimization, and allow `unrs-resolver` for its native resolver. No application dependency versions or lockfile changed.
+- **Analytics consent code quality:** Removed an unused type import and changed the Meta queue variable to `const`. Reworked consent settings checkboxes to derive their initial values from the consent snapshot instead of synchronously setting state in an effect. This preserves saved-consent behavior and removes the lint violation.
+- **Launch verifier:** Updated three stale assertions to reflect the current website-service title, the verified Nov 29 service-page sitemap date, and the verified Nov 29 pricing-guide modified date. No website content or SEO metadata changed.
+- **Verification:** `pnpm exec tsc --noEmit`, `pnpm lint`, `pnpm test:lead-tracking`, `pnpm build`, and local `pnpm verify:launch` passed. The lead test used mocked providers and sent no email or Analytics event.
+
 ## 2026-11-24
 
 - **Website:** Corrected only two sitemap `lastmod` dates to match verified substantial content updates: website service page (Nov 21) and Google Business Profile optimization guide (Nov 7). No page copy, design, pricing, routes, canonical metadata, schema, tracking, or service configuration changed.

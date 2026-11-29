@@ -11,7 +11,6 @@ import {
   readMetaConsentChoice,
   saveAnalyticsChoice,
   saveMetaConsentChoice,
-  type AnalyticsChoice,
 } from '@/lib/analytics'
 
 type MetaPixelFunction = NonNullable<Window['fbq']> & {
@@ -59,8 +58,7 @@ function startAnalytics() {
 }
 
 function createMetaPixelQueue(): MetaPixelFunction {
-  let fbq: MetaPixelFunction
-  fbq = (...args: unknown[]) => {
+  const fbq: MetaPixelFunction = (...args: unknown[]) => {
     if (fbq.callMethod) fbq.callMethod(...args)
     else fbq.queue?.push(args)
   }
@@ -120,22 +118,19 @@ export function AnalyticsConsent() {
   const pathname = usePathname()
   const snapshot = useSyncExternalStore(subscribeToChoice, readConsentSnapshot, () => 'unset|unset')
   const [settingsOpen, setSettingsOpen] = useState(false)
-  const [analyticsAllowed, setAnalyticsAllowed] = useState(false)
-  const [metaAllowed, setMetaAllowed] = useState(false)
+  const [analyticsDraft, setAnalyticsDraft] = useState<boolean | null>(null)
+  const [metaDraft, setMetaDraft] = useState<boolean | null>(null)
   const lastPage = useRef<string | null>(null)
   const lastMetaPage = useRef<string | null>(null)
   const [savedAnalyticsChoice, savedMetaChoice] = snapshot.split('|')
+  const analyticsAllowed = analyticsDraft ?? (savedAnalyticsChoice === 'accepted')
+  const metaAllowed = metaDraft ?? (savedMetaChoice === 'accepted')
 
   useEffect(() => {
     const openSettings = () => setSettingsOpen(true)
     window.addEventListener('kiszely:analytics-settings', openSettings)
     return () => window.removeEventListener('kiszely:analytics-settings', openSettings)
   }, [])
-
-  useEffect(() => {
-    setAnalyticsAllowed(readAnalyticsChoice() === 'accepted')
-    setMetaAllowed(readMetaConsentChoice() === 'accepted')
-  }, [snapshot, settingsOpen])
 
   useEffect(() => {
     const page = window.location.origin + window.location.pathname
@@ -187,6 +182,8 @@ export function AnalyticsConsent() {
 
     window.dispatchEvent(new Event(choiceChanged))
     setSettingsOpen(false)
+    setAnalyticsDraft(null)
+    setMetaDraft(null)
 
     const revokedAnalytics = wasAnalyticsAllowed && !allowAnalytics
     const revokedMeta = wasMetaAllowed && !allowMeta
@@ -206,7 +203,7 @@ export function AnalyticsConsent() {
       <div className="mt-4 grid gap-3">
         {analyticsId && (
           <label className="flex cursor-pointer items-start gap-3 rounded-lg border border-border p-3">
-            <input type="checkbox" checked={analyticsAllowed} onChange={(event) => setAnalyticsAllowed(event.target.checked)} className="mt-1" />
+            <input type="checkbox" checked={analyticsAllowed} onChange={(event) => setAnalyticsDraft(event.target.checked)} className="mt-1" />
             <span className="text-sm leading-relaxed text-muted-foreground">
               <strong className="block text-foreground">Statisztika (Google Analytics)</strong>
               Az oldalmegtekintéseket és az űrlapküldéseket méri.
@@ -215,7 +212,7 @@ export function AnalyticsConsent() {
         )}
         {metaPixelId && (
           <label className="flex cursor-pointer items-start gap-3 rounded-lg border border-border p-3">
-            <input type="checkbox" checked={metaAllowed} onChange={(event) => setMetaAllowed(event.target.checked)} className="mt-1" />
+            <input type="checkbox" checked={metaAllowed} onChange={(event) => setMetaDraft(event.target.checked)} className="mt-1" />
             <span className="text-sm leading-relaxed text-muted-foreground">
               <strong className="block text-foreground">Meta-hirdetések mérése</strong>
               A Meta méri az oldalmegtekintést és az űrlap sikeres elküldését. Az űrlap válaszait nem küldjük el a Metának.
