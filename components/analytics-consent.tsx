@@ -199,7 +199,7 @@ export function AnalyticsConsent() {
     <aside role="dialog" aria-label="Mérési beállítások" className="fixed inset-x-4 bottom-4 z-50 mx-auto max-w-xl rounded-2xl border border-border bg-background p-5 shadow-2xl sm:p-6">
       <h2 className="text-lg font-bold text-foreground">Mérési beállítások</h2>
       <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-        Az alábbi választható mérések nem szükségesek az oldal vagy az űrlap használatához. Ha valamelyiket elutasítja, attól még elküldheti a jelentkezését. A választását később a láblécben módosíthatja.{' '}
+        A mérések opcionálisak, az űrlap ezek nélkül is elküldhető. Döntését később a láblécben módosíthatja.{' '}
         <Link href="/hu/adatkezeles/" className="text-primary underline">Részletek az adatkezelésről</Link>.
       </p>
 
@@ -208,8 +208,8 @@ export function AnalyticsConsent() {
           <label className="flex cursor-pointer items-start gap-3 rounded-lg border border-border p-3">
             <input type="checkbox" checked={analyticsAllowed} onChange={(event) => setAnalyticsAllowed(event.target.checked)} className="mt-1" />
             <span className="text-sm leading-relaxed text-muted-foreground">
-              <strong className="block text-foreground">Statisztikai mérés (Google Analytics)</strong>
-              Segít megérteni, mely oldalakat látogatják meg, és hogy sikeresen elküldhető-e az űrlap.
+              <strong className="block text-foreground">Statisztika (Google Analytics)</strong>
+              Az oldalmegtekintéseket és az űrlapküldéseket méri.
             </span>
           </label>
         )}
@@ -217,8 +217,8 @@ export function AnalyticsConsent() {
           <label className="flex cursor-pointer items-start gap-3 rounded-lg border border-border p-3">
             <input type="checkbox" checked={metaAllowed} onChange={(event) => setMetaAllowed(event.target.checked)} className="mt-1" />
             <span className="text-sm leading-relaxed text-muted-foreground">
-              <strong className="block text-foreground">Hirdetési mérés és célzás (Meta)</strong>
-              A Meta Pixel sütikkel méri az oldalmegtekintést. A Conversions API a sikeresen elküldött prototípus-jelentkezés eseményét, az oldal URL-jét, a böngésző User-Agent adatát és IP-címét küldi el a Metának. Az űrlap mezőinek tartalmát nem küldjük el.
+              <strong className="block text-foreground">Meta-hirdetések mérése</strong>
+              A Meta méri az oldalmegtekintést és az űrlap sikeres elküldését. Az űrlap válaszait nem küldjük el a Metának.
             </span>
           </label>
         )}
