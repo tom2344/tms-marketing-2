@@ -6,7 +6,7 @@ import { JsonLd, breadcrumbData } from '@/components/seo-json-ld'
 
 const siteUrl = 'https://www.kiszelymarketing.com'
 const canonicalUrl = `${siteUrl}/hu/weboldal-keszites-budapest/`
-const title = 'Céges weboldal készítés | Budapest és országosan'
+const title = 'Weboldal készítés Budapest és országosan | Csomagárak'
 const description = 'Üzleti weboldal készítés vállalkozásoknak, egyszeri projektként. Starter 160.000–200.000 Ft, Premium 250.000 Ft-tól. Egyeztetett tartalommal és átadással.'
 
 export const metadata: Metadata = {
@@ -93,7 +93,7 @@ export default function WebsiteBudapestPage() {
 
         <section id="csomagok" className="section muted-section">
           <div className="site-shell flex flex-col gap-12">
-            <SectionHeading eyebrow="Árak" title="Átlátható weboldalcsomagok." description="A végleges tartalmat, funkciókat és árat az egyeztetés után, írásban rögzítjük." />
+            <SectionHeading eyebrow="Árak" title="Weboldal készítés árak és csomagok." description="A végleges tartalmat, funkciókat és árat az egyeztetés után, írásban rögzítjük." />
             <div className="grid gap-5 lg:grid-cols-2">
               <article className="price-card">
                 <p className="eyebrow">Weboldal</p><h2>Starter</h2><strong>160.000–200.000 Ft</strong><p>Professzionális, mobilbarát bemutatkozó weboldal.</p>

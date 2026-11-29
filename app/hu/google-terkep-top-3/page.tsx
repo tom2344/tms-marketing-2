@@ -7,8 +7,8 @@ import { JsonLd, breadcrumbData } from '@/components/seo-json-ld'
 
 const siteUrl = 'https://www.kiszelymarketing.com'
 const canonicalUrl = `${siteUrl}/hu/google-terkep-top-3/`
-const title = 'Google Térkép Top 3 és Cégprofil-optimalizálás'
-const description = 'Google Térkép Top 3 szolgáltatás kisvállalkozásoknak: Cégprofil- és weboldal-optimalizálás, versenytárselemzés, helyezéskövetés és átlátható 90 napos folyamat.'
+const title = 'Google Cégprofil optimalizálás | Google Térkép Top 3'
+const description = 'Google Cégprofil-optimalizálás és Google Térkép Top 3 szolgáltatás vállalkozásoknak: profil, weboldal, versenytárselemzés és helyezéskövetés, 90 napos folyamattal.'
 
 export const metadata: Metadata = {
   title,
@@ -57,7 +57,7 @@ export default function GoogleMapsTopThreePage() {
       <main>
         <PageHero
           eyebrow="Google Térkép Top 3"
-          title="Legyen látható ott, ahol a helyi ügyfelek keresnek."
+          title="Google Cégprofil-optimalizálás a Térkép Top 3 céljáért."
           lead={<><p>A Google Térkép Top 3 szolgáltatás a Google Cégprofil, a weboldal és a helyi online jelenlét összehangolt fejlesztését jelenti. A cél a kezdés előtt írásban rögzített keresésnél és területen elérni a Top 3 helyezést 90 napon belül.</p><div className="mt-6 flex flex-wrap gap-3"><Link href="/hu/kapcsolat/" className="button-primary">Ingyenes konzultáció <ArrowRight data-icon="inline-end" /></Link><Link href="/hu/#kalkulator" className="button-outline">Hívás- és munkakalkulátor</Link></div></>}
           breadcrumbs={[{ label: 'Kezdőlap', href: '/hu/' }, { label: 'Google Térkép Top 3' }]}
         />
