@@ -14,11 +14,8 @@ export default function PrototypeLeadForm() {
     const form = event.currentTarget
     const payload: Record<string, unknown> = Object.fromEntries(new FormData(form).entries())
     const email = String(payload.contact_email ?? '').trim()
-    const phone = String(payload.contact_phone ?? '').trim()
     const validEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)
-    const phoneDigits = phone.replace(/\D/g, '')
-    const validPhone = /^\+?[\d\s().-]+$/.test(phone) && phoneDigits.length >= 7 && phoneDigits.length <= 15
-    if (!validEmail && !validPhone) {
+    if (!validEmail) {
       setStatus('contact-error')
       form.querySelector<HTMLInputElement>('#contact-email')?.focus()
       return
@@ -59,9 +56,9 @@ export default function PrototypeLeadForm() {
       <div className={styles.field}><label htmlFor="current-presence">Jelenlegi weboldal vagy közösségi oldal linkje</label><input id="current-presence" name="current_presence" type="url" inputMode="url" placeholder="https://…" maxLength={2048} required /><p className={styles.hint}>Ha nincs weboldalad, add meg a Facebook-, Instagram- vagy bármely másik oldalad linkjét, ahol jelen vagy.</p></div>
       <div className={styles.field}><label htmlFor="goal">Mit szeretnél elérni az új weboldallal?</label><textarea id="goal" name="goal" placeholder="Például: több ajánlatkérést, új szolgáltatás bemutatását…" maxLength={3000} required /></div>
       <div className={styles.field}><label htmlFor="contact-name">Neved</label><input id="contact-name" name="contact_name" type="text" autoComplete="name" placeholder="Teljes név" maxLength={120} required /></div>
-      <div className={styles.field}><label htmlFor="contact-email">E-mail-cím</label><input id="contact-email" name="contact_email" type="email" autoComplete="email" placeholder="nev@pelda.hu" maxLength={254} /></div>
-      <div className={styles.field}><label htmlFor="contact-phone">Telefonszám</label><input id="contact-phone" name="contact_phone" type="tel" autoComplete="tel" placeholder="+36 30 123 4567" maxLength={32} /><p className={styles.hint}>Adj meg e-mail-címet vagy telefonszámot. Legalább az egyik szükséges.</p></div>
-      {status === 'contact-error' && <p className={styles.formError} role="alert">A jelentkezéshez adj meg egy érvényes e-mail-címet vagy telefonszámot.</p>}
+      <div className={styles.field}><label htmlFor="contact-email">E-mail-cím, ahová elküldhetjük a kész prototípust</label><input id="contact-email" name="contact_email" type="email" autoComplete="email" placeholder="nev@pelda.hu" maxLength={254} required /></div>
+      <div className={styles.field}><label htmlFor="contact-phone">Telefonszám (nem kötelező)</label><input id="contact-phone" name="contact_phone" type="tel" autoComplete="tel" placeholder="+36 30 123 4567" maxLength={32} /></div>
+      {status === 'contact-error' && <p className={styles.formError} role="alert">Adj meg egy érvényes e-mail-címet, ahová elküldhetjük a prototípust.</p>}
       <button className={styles.submit} type="submit" disabled={status === 'sending'}>{status === 'sending' ? 'Küldés folyamatban…' : 'Jelentkezem az ingyenes prototípusra'}</button>
       {status === 'error' && <p className={styles.formError} role="alert">Most nem sikerült elküldeni a jelentkezést. Kérlek, próbáld meg újra, vagy írj a tamas@kiszelymarketing.com címre.</p>}
       <p className={styles.privacy}>Az adataidat a jelentkezésed és a kapcsolatfelvétel érdekében használjuk. Részletek az <Link href="/hu/adatkezeles/">adatkezelési tájékoztatóban</Link>.</p>

@@ -92,11 +92,9 @@ export async function POST(request: Request) {
   const contactEmail = clean(body.contact_email, 254) || legacyEmail
   const contactPhone = clean(body.contact_phone, 32) || legacyPhone
   const validEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contactEmail)
-  const phoneDigits = contactPhone.replace(/\D/g, '')
-  const validPhone = /^\+?[\d\s().-]+$/.test(contactPhone) && phoneDigits.length >= 7 && phoneDigits.length <= 15
 
   if (!business || !currentPresence || !goal || !contactName) return json({ error: 'missing_fields' }, 400)
-  if (!validEmail && !validPhone) return json({ error: 'missing_contact_method' }, 400)
+  if (!validEmail) return json({ error: 'missing_or_invalid_email' }, 400)
   try {
     const url = new URL(currentPresence)
     if (url.protocol !== 'http:' && url.protocol !== 'https:') return json({ error: 'invalid_url' }, 400)
