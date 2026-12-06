@@ -85,9 +85,18 @@ export async function POST(request: Request) {
   const business = clean(body.business, 160)
   const currentPresence = clean(body.current_presence, 2048)
   const goal = clean(body.goal, 3000)
-  const contact = clean(body.contact, 300)
+  const legacyContact = clean(body.contact, 300)
+  const legacyEmail = legacyContact.match(/[^\s,;<>]+@[^\s,;<>]+\.[^\s,;<>]+/)?.[0] ?? ''
+  const legacyPhone = legacyContact.match(/\+?\d[\d\s().-]{5,}\d/)?.[0] ?? ''
+  const contactName = clean(body.contact_name, 120) || clean(legacyContact.replace(legacyEmail, '').replace(legacyPhone, ''), 120)
+  const contactEmail = clean(body.contact_email, 254) || legacyEmail
+  const contactPhone = clean(body.contact_phone, 32) || legacyPhone
+  const validEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contactEmail)
+  const phoneDigits = contactPhone.replace(/\D/g, '')
+  const validPhone = /^\+?[\d\s().-]+$/.test(contactPhone) && phoneDigits.length >= 7 && phoneDigits.length <= 15
 
-  if (!business || !currentPresence || !goal || !contact) return json({ error: 'missing_fields' }, 400)
+  if (!business || !currentPresence || !goal || !contactName) return json({ error: 'missing_fields' }, 400)
+  if (!validEmail && !validPhone) return json({ error: 'missing_contact_method' }, 400)
   try {
     const url = new URL(currentPresence)
     if (url.protocol !== 'http:' && url.protocol !== 'https:') return json({ error: 'invalid_url' }, 400)
@@ -101,7 +110,7 @@ export async function POST(request: Request) {
     return json({ error: 'not_configured' }, 503)
   }
 
-  const replyTo = contact.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i)?.[0]
+  const replyTo = validEmail ? contactEmail : undefined
   const text = [
     'Új weboldal-prototípus jelentkezés',
     '',
@@ -111,7 +120,9 @@ export async function POST(request: Request) {
     'Cél az új weboldallal:',
     goal,
     '',
-    `Kapcsolat: ${contact}`,
+    `Név: ${contactName}`,
+    `E-mail-cím: ${contactEmail || 'nincs megadva'}`,
+    `Telefonszám: ${contactPhone || 'nincs megadva'}`,
   ].join('\n')
 
   try {
