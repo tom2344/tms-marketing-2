@@ -94,6 +94,7 @@ export default function WebsiteBudapestPage() {
         <section id="csomagok" className="section muted-section">
           <div className="site-shell flex flex-col gap-12">
             <SectionHeading eyebrow="Árak" title="Weboldal készítés árak és csomagok." description="A végleges tartalmat, funkciókat és árat az egyeztetés után, írásban rögzítjük." />
+            <p className="text-lg leading-relaxed text-muted-foreground">Mielőtt csomagot választ, nézze meg, mi befolyásolja a végösszeget. <Link href="/hu/tudastar/weboldal-keszites-arak-2026/" className="font-semibold text-primary underline">A weboldalkészítés árait és a két csomag tartalmát részletesen is összehasonlítjuk.</Link></p>
             <div className="grid gap-5 lg:grid-cols-2">
               <article className="price-card">
                 <p className="eyebrow">Weboldal</p><h2>Starter</h2><strong>160.000–200.000 Ft</strong><p>Professzionális, mobilbarát bemutatkozó weboldal.</p>

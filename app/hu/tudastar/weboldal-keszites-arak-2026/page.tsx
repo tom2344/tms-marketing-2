@@ -3,7 +3,7 @@ import { WebsiteGuidePage, websiteGuideMetadata } from '@/components/website-gui
 const slug = 'weboldal-keszites-arak-2026'
 const title = 'Weboldal készítés árak 2026: mit kap a pénzéért?'
 const description = 'Honlapkészítés árak konkrét csomagokkal: Starter 160.000–200.000 Ft, Premium 250.000 Ft-tól. Terjedelem, külön költségek és ajánlat-ellenőrzőlista.'
-const dateModified = '2026-11-29'
+const dateModified = '2026-12-21'
 export const metadata = websiteGuideMetadata({ slug, title, description, dateModified })
 
 const sections = [
@@ -70,5 +70,5 @@ const related = [
 ] as const
 
 export default function WebsitePricingGuidePage() {
-  return <WebsiteGuidePage slug={slug} title={title} description={description} dateModified={dateModified} readTime="7 perc" introduction="Két ajánlat érkezik ugyanarra a weboldalra. Az egyik olcsóbb, a másik drágább. Mielőtt a végösszeg alapján döntene, tegye egymás mellé, pontosan mit adnak át. Itt a saját csomagjainkon mutatjuk meg, mire érdemes figyelni." sections={sections} questions={questions} related={related} service={{ title: 'Weboldalt készíttetne? Nézze meg a csomagokat és a pontos árakat.', description: 'A Starter 160.000–200.000 Ft, a Premium 250.000 Ft-tól indul. Kérhet ingyenes, személyre szabott weboldal-prototípust, mielőtt döntene. A prototípus nem kötelezi megrendelésre, a kész weboldal külön megbízás. A projekt terjedelmét és végleges díját írásban egyeztetjük.', href: '/hu/weboldal-keszites-budapest/#csomagok', label: 'Weboldalcsomagok és árak' }} contactTitle="Írja meg, mire kell az oldal. Adunk rá egy konkrét ajánlatot." />
+  return <WebsiteGuidePage slug={slug} title={title} description={description} dateModified={dateModified} readTime="7 perc" introduction="A Kiszely Marketingnél az egyoldalas Starter weboldal egyszeri díja 160.000–200.000 Ft, a többoldalas Premium 250.000 Ft-tól indul. A pontos árat az oldalak és funkciók alapján, írásos ajánlatban rögzítjük. Az összehasonlításból kiderül, mi tartozik a csomagokhoz, és milyen külön költségekre érdemes rákérdezni." sections={sections} questions={questions} related={related} service={{ title: 'Weboldalt készíttetne? Nézze meg a csomagokat és a pontos árakat.', description: 'A Starter 160.000–200.000 Ft, a Premium 250.000 Ft-tól indul. Kérhet ingyenes, személyre szabott weboldal-prototípust, mielőtt döntene. A prototípus nem kötelezi megrendelésre, a kész weboldal külön megbízás. A projekt terjedelmét és végleges díját írásban egyeztetjük.', href: '/hu/weboldal-keszites-budapest/#csomagok', label: 'Weboldalcsomagok és árak' }} contactTitle="Írja meg, mire kell az oldal. Adunk rá egy konkrét ajánlatot." />
 }

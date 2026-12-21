@@ -225,7 +225,7 @@ const sitemap = await sitemapResponse.text()
 const sitemapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1])
 assert.deepEqual(sitemapUrls.sort(), publicPages.map(path => `${finalOrigin}${path}`).sort(), 'Sitemap must contain exactly the public Kiszely Marketing URLs')
 assert.ok(!sitemap.includes('ttamasmarketing.com'), 'Old domain remains in sitemap.xml')
-assert.match(sitemap, /<loc>https:\/\/www\.kiszelymarketing\.com\/hu\/weboldal-keszites-budapest\/<\/loc>\s*<lastmod>2026-11-28T22:00:00\.000Z<\/lastmod>/, 'Website service sitemap date must match its verified significant update')
+assert.match(sitemap, /<loc>https:\/\/www\.kiszelymarketing\.com\/hu\/weboldal-keszites-budapest\/<\/loc>\s*<lastmod>2026-12-21T00:00:00\.000Z<\/lastmod>/, 'Website service sitemap date must match its verified significant update')
 assert.match(sitemap, /<loc>https:\/\/www\.kiszelymarketing\.com\/hu\/tudastar\/google-cegprofil-optimalizalas\/<\/loc>\s*<lastmod>2026-11-07T00:00:00\.000Z<\/lastmod>/, 'Business Profile guide sitemap date must match its verified significant update')
 
 for (const path of ['/hu/weboldal-felujitas/', '/hu/tudastar/google-cegprofil-letrehozasa/', '/hu/tudastar/weboldal-keszites-arak-2026/']) {
@@ -240,7 +240,7 @@ const profileGuide = publicPageHtml.get('/hu/tudastar/google-cegprofil-letrehoza
 assert.ok(profileGuide.includes('"datePublished":"2026-10-31"'), 'New guide publication date must be accurate')
 assert.ok(profileGuide.includes('support.google.com/business/answer/2911778'), 'Setup guide must cite the official instructions')
 const priceGuide = publicPageHtml.get('/hu/tudastar/weboldal-keszites-arak-2026/')
-assert.ok(priceGuide.includes('"datePublished":"2026-10-08"') && priceGuide.includes('"dateModified":"2026-11-29"'), 'Pricing guide must preserve publication date and record its revision')
+assert.ok(priceGuide.includes('"datePublished":"2026-10-08"') && priceGuide.includes('"dateModified":"2026-12-21"'), 'Pricing guide must preserve publication date and record its revision')
 assert.ok(priceGuide.includes('<caption') && priceGuide.includes('scope="col"') && priceGuide.includes('scope="row"'), 'Package comparison needs accessible table labels')
 
 console.log('Launch verification passed:', { baseUrl, routes: ['/', '/hu', ...publicPages, '/en/', '/nem-letezo-oldal/', '/robots.txt', '/sitemap.xml'] })

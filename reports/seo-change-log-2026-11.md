@@ -37,3 +37,10 @@
 - 2026-12-21: /hu/weboldal-felujitas/ – Clarified the main heading to name the renovation service, based on Hungarian Search Console impressions. Monitor page queries and enquiries after deployment.
 
 - 2026-12-21: /weboldalprototipus/ – Fixed successful lead measurement so Google Analytics consent works independently of Meta consent. Existing consent checks still control each platform. Verify consent combinations and monitor lead reports.
+
+## 2026-12-21 — Pricing search opportunity
+
+- Search Console, Hungary, Web, Nov 22–Dec 19 vs Oct 25–Nov 21: 217 vs 297 impressions, 3 vs 6 clicks, CTR 1.4% vs 2.0%, average position 33.7 vs 29.2. Small volumes; no causal inference.
+- /hu/tudastar/weboldal-keszites-arak-2026/: “weboldal készítés árak” had 12 impressions, 0 clicks, average position 38.9, versus 0 reported impressions in the previous period. Added the confirmed package prices to the introduction.
+- /hu/weboldal-keszites-budapest/: Added a contextual link from the pricing section to the detailed pricing guide. Updated only these two sitemap modification dates.
+- Verify with the same Hungary-filtered query and page reports in 4–6 weeks; track clicks and genuine enquiries separately. No production form test submitted.
