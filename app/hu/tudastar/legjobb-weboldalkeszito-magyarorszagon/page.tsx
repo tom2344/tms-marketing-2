@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   title: { absolute: title },
   description,
   alternates: { canonical: canonicalUrl },
-  openGraph: { title, description, url: canonicalUrl, siteName: 'Kiszely Marketing', locale: 'hu_HU', type: 'article', publishedTime: '2026-10-08', modifiedTime: '2026-11-22', authors: [`${siteUrl}/hu/rolunk/`], images: [{ url: '/images/og-image.webp', width: 1200, height: 630, alt: 'Kiszely Marketing: útmutató a weboldalkészítő kiválasztásához' }] },
+  openGraph: { title, description, url: canonicalUrl, siteName: 'Kiszely Marketing', locale: 'hu_HU', type: 'article', publishedTime: '2026-10-08', modifiedTime: '2026-12-21', authors: [`${siteUrl}/hu/rolunk/`], images: [{ url: '/images/og-image.webp', width: 1200, height: 630, alt: 'Kiszely Marketing: útmutató a weboldalkészítő kiválasztásához' }] },
   twitter: { card: 'summary_large_image', title, description, images: ['/images/og-image.webp'] },
   robots: { index: true, follow: true },
 }
@@ -36,7 +36,7 @@ const articleData = {
   mainEntityOfPage: canonicalUrl,
   inLanguage: 'hu-HU',
   datePublished: '2026-10-08',
-  dateModified: '2026-11-22',
+  dateModified: '2026-12-21',
   author: { '@type': 'Person', '@id': `${siteUrl}/#founder`, name: 'Tamás', url: `${siteUrl}/hu/rolunk/` },
   publisher: { '@id': `${siteUrl}/#organization` },
   image: `${siteUrl}/images/og-image.webp`,
@@ -51,8 +51,8 @@ export default function BestWebsiteCreatorGuidePage() {
           title={title}
           lead={<>
             <p>Nem ugyanaz a jó választás annak, aki maga szeretné összeállítani az oldalát, és annak, aki egy szakemberre bízná a tervezést és a kivitelezést. Az alábbi szempontok segítenek dönteni. Ha weboldalt szeretne készíttetni, megmutatjuk azt is, miben tud segíteni a Kiszely Marketing.</p>
-            <p className="mt-4 text-base">Szerző: Tamás · Frissítve: 2026. november 22.</p>
-            <div className="mt-6 flex flex-wrap gap-3"><Link href="/hu/kapcsolat/" className="button-primary">Kérek egy ajánlatot <ArrowRight data-icon="inline-end" /></Link><a href="#szempontok" className="button-outline">Mire figyeljek?</a></div>
+            <p className="mt-4 text-base">Szerző: Tamás · Frissítve: 2026. december 21.</p>
+            <div className="mt-6 flex flex-wrap gap-3"><Link href="/weboldalprototipus/" className="button-primary">Ingyenes prototípust kérek <ArrowRight data-icon="inline-end" /></Link><a href="#szempontok" className="button-outline">Mire figyeljek?</a></div>
           </>}
           breadcrumbs={[{ label: 'Kezdőlap', href: '/hu/' }, { label: 'Tudástár', href: '/hu/tudastar/' }, { label: title }]}
         />

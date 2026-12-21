@@ -50,3 +50,9 @@
 - /hu/weboldal-keszites-budapest/: The free-prototype CTA now opens the dedicated prototype application. The pricing guide also offers a direct prototype application link.
 - GA4, Nov 23–Dec 20: 14 Organic Search sessions, zero key events for that channel. This does not establish whether every genuine enquiry was captured. No production form submission or analytics test event sent.
 - Verify the live links after deployment and compare organic key events with actual enquiries over the next 28 days.
+
+## 2026-12-21 — Website-maker enquiry path
+
+- Hungary, Nov 22–Dec 19: “weboldal készítő cégek” generated 3 impressions, 0 clicks, average position 10.3, on /hu/tudastar/legjobb-weboldalkeszito-magyarorszagon/. The sample is too small to establish a stable rank.
+- Added a direct link to the existing free prototype application in the guide hero. Preserved the exact title and H1. Updated the guide modification date and sitemap.
+- Recheck the page and related commercial queries in 28 days; assess clicks and genuine enquiries separately. No production test submitted.
