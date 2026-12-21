@@ -33,3 +33,5 @@
 - Own Google Business Profile and rank-grid checks do not apply to the Romanian online business as currently described. Do not create an ineligible profile.
 
 - 2026-12-21: /hu/tudastar/google-cegprofil-letrehozasa/ – Added an answer and Google source for editing an existing profile, prompted by Search Console queries; updated the modification date. Recheck query impressions, clicks and position after several weeks.
+
+- 2026-12-21: /hu/weboldal-felujitas/ – Clarified the main heading to name the renovation service, based on Hungarian Search Console impressions. Monitor page queries and enquiries after deployment.
