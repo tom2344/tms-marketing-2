@@ -33,7 +33,7 @@ export default function PrototypeLeadForm() {
         body: JSON.stringify(payload),
       })
       if (!response.ok) throw new Error('submission_failed')
-      if (measurementConsent) trackSuccessfulLead(eventId)
+      trackSuccessfulLead(eventId)
       setStatus('success')
       form.reset()
     } catch {

@@ -35,3 +35,5 @@
 - 2026-12-21: /hu/tudastar/google-cegprofil-letrehozasa/ – Added an answer and Google source for editing an existing profile, prompted by Search Console queries; updated the modification date. Recheck query impressions, clicks and position after several weeks.
 
 - 2026-12-21: /hu/weboldal-felujitas/ – Clarified the main heading to name the renovation service, based on Hungarian Search Console impressions. Monitor page queries and enquiries after deployment.
+
+- 2026-12-21: /weboldalprototipus/ – Fixed successful lead measurement so Google Analytics consent works independently of Meta consent. Existing consent checks still control each platform. Verify consent combinations and monitor lead reports.
