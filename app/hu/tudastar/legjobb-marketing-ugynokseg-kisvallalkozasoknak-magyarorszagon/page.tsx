@@ -122,6 +122,16 @@ export default function SmallBusinessMarketingPartnerGuidePage() {
           </section>
 
           <section className="section">
+            <div className="site-shell grid gap-8 lg:grid-cols-[1fr_1.2fr]">
+              <SectionHeading eyebrow="Gyakori kérdés" title="SEO tanácsadó vagy ügynökség?" />
+              <div className="space-y-4 leading-relaxed text-muted-foreground">
+                <p>Ha a csapata el tudja végezni a munkát, egy tanácsadó segíthet a hibák feltárásában és a feladatok sorrendjének kijelölésében. Ha a megvalósításhoz is segítség kell, kérdezze meg, ki végzi el a profil és a weboldal módosításait, és hogyan mérik a haladást.</p>
+                <p>A Kiszely Marketing a <Link href="/hu/google-terkep-top-3/" className="font-bold text-primary underline">Google Térkép Top 3 szolgáltatásban</Link> a jogosult Cégprofilon és a kapcsolódó weboldalon dolgozik. Az egyeztetett keresést és mérési területet előre írásban rögzítjük.</p>
+              </div>
+            </div>
+          </section>
+
+          <section className="section">
             <div className="site-shell flex flex-col gap-8"><SectionHeading eyebrow="Kapcsolódó útmutatók" title="A döntéshez szükséges részletek." /><div className="grid gap-5 md:grid-cols-3"><ArticleCard href="/hu/tudastar/organikus-talalat-vagy-google-terkep/" title="Organikus találat vagy Google Térkép?" description="Melyik keresési felület milyen munkát igényel?" /><ArticleCard href="/hu/tudastar/google-terkep-rangsorolas/" title="Mi alapján rangsorol a Google Térkép?" description="Relevancia, távolság és ismertség a Google útmutatója alapján." /><ArticleCard href="/hu/tudastar/legjobb-weboldalkeszito-magyarorszagon/" title="Hogyan válasszon weboldalkészítőt?" description="Program vagy szakember, hozzáférések, tartalom és teljes költség." /></div></div>
           </section>
         </article>

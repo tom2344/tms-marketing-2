@@ -56,3 +56,6 @@
 - Hungary, Nov 22–Dec 19: “weboldal készítő cégek” generated 3 impressions, 0 clicks, average position 10.3, on /hu/tudastar/legjobb-weboldalkeszito-magyarorszagon/. The sample is too small to establish a stable rank.
 - Added a direct link to the existing free prototype application in the guide hero. Preserved the exact title and H1. Updated the guide modification date and sitemap.
 - Recheck the page and related commercial queries in 28 days; assess clicks and genuine enquiries separately. No production test submitted.
+## 2027-01-02 — Adviser or agency question
+
+- Added a direct answer and service link to the marketing partner guide. Hungarian Search Console showed impressions for a question comparing an SEO adviser with an agency. Review page queries, clicks and enquiries after several weeks. The reporting sample is small.
