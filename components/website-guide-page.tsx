@@ -56,6 +56,7 @@ export function WebsiteGuidePage({
   datePublished = published,
   dateModified = datePublished,
   service = { title: 'A pontos terjedelem az üzleti céllal kezdődik.', description: 'A Starter és Premium csomag tartalmát, a szükséges funkciókat, a határidőt és a végleges díjat minden projekt előtt írásban rögzítjük.', href: '/hu/weboldal-keszites-budapest/', label: 'Weboldalcsomagok és árak' },
+  secondaryAction = { href: '/hu/kapcsolat/', label: 'Ajánlatot kérek' },
   contactDescription = 'Írja meg röviden, milyen vállalkozáshoz és milyen céllal készülne az oldal. A következő lépést, a szükséges tartalmat és a várható terjedelmet az egyeztetésen pontosítjuk.',
 }: {
   slug: string
@@ -72,6 +73,7 @@ export function WebsiteGuidePage({
   dateModified?: string
   service?: { title: string; description: string; href: string; label: string }
   contactDescription?: string
+  secondaryAction?: { href: string; label: string }
 }) {
   const canonicalUrl = `${siteUrl}/hu/tudastar/${slug}/`
   const articleData = {
@@ -132,7 +134,7 @@ export function WebsiteGuidePage({
               <h2 className="mt-4 font-serif text-4xl leading-tight md:text-5xl">{service.title}</h2>
               <p className="mt-6 text-lg leading-relaxed text-muted-foreground">{service.description}</p>
               {sources.length > 0 && <div className="mt-8 rounded-2xl border border-border bg-card p-6 text-sm leading-relaxed text-muted-foreground"><strong className="text-foreground">További források:</strong>{' '}{sources.map((source, index) => <span key={source.href}>{index > 0 && ' · '}<a href={source.href} target="_blank" rel="noreferrer" className="text-primary underline">{source.label}</a></span>)}</div>}
-              <div className="mt-8 flex flex-wrap gap-3"><Link href={service.href} className="button-primary">{service.label}</Link><Link href="/hu/kapcsolat/" className="button-outline">Ajánlatot kérek</Link></div>
+              <div className="mt-8 flex flex-wrap gap-3"><Link href={service.href} className="button-primary">{service.label}</Link><Link href={secondaryAction.href} className="button-outline">{secondaryAction.label}</Link></div>
             </div>
           </section>
 

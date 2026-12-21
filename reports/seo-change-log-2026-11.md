@@ -44,3 +44,9 @@
 - /hu/tudastar/weboldal-keszites-arak-2026/: “weboldal készítés árak” had 12 impressions, 0 clicks, average position 38.9, versus 0 reported impressions in the previous period. Added the confirmed package prices to the introduction.
 - /hu/weboldal-keszites-budapest/: Added a contextual link from the pricing section to the detailed pricing guide. Updated only these two sitemap modification dates.
 - Verify with the same Hungary-filtered query and page reports in 4–6 weeks; track clicks and genuine enquiries separately. No production form test submitted.
+
+## 2026-12-21 — Prototype enquiry path
+
+- /hu/weboldal-keszites-budapest/: The free-prototype CTA now opens the dedicated prototype application. The pricing guide also offers a direct prototype application link.
+- GA4, Nov 23–Dec 20: 14 Organic Search sessions, zero key events for that channel. This does not establish whether every genuine enquiry was captured. No production form submission or analytics test event sent.
+- Verify the live links after deployment and compare organic key events with actual enquiries over the next 28 days.
