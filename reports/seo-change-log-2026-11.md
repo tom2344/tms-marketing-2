@@ -31,3 +31,5 @@
 - Compare competitor referring domains and review external business listings/reviews with verified sources.
 - Complete mobile checks on every priority route and confirm actual served image sizes at 360/390 px.
 - Own Google Business Profile and rank-grid checks do not apply to the Romanian online business as currently described. Do not create an ineligible profile.
+
+- 2026-12-21: /hu/tudastar/google-cegprofil-letrehozasa/ – Added an answer and Google source for editing an existing profile, prompted by Search Console queries; updated the modification date. Recheck query impressions, clicks and position after several weeks.

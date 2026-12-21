@@ -4,7 +4,8 @@ const slug = 'google-cegprofil-letrehozasa'
 const title = 'Google Cégprofil létrehozása: útmutató vállalkozóknak'
 const description = 'Google Cégem létrehozása érthetően: meglévő profil keresése, jogosultság, adatok, igazolás és hozzáférés. Hivatalos Google-forrásokkal.'
 const datePublished = '2026-10-31'
-export const metadata = websiteGuideMetadata({ slug, title, description, datePublished })
+const dateModified = '2026-12-21'
+export const metadata = websiteGuideMetadata({ slug, title, description, datePublished, dateModified })
 
 const sections = [
   { eyebrow: 'Mielőtt elkezdi', title: 'Előbb keresse meg a vállalkozását.', paragraphs: [
@@ -33,6 +34,7 @@ const sections = [
   ] },
 ] as const
 const questions = [
+  { question: 'Hogyan szerkeszthetem a meglévő Google Cégprofilomat?', answer: 'Jelentkezzen be a profilhoz kapcsolódó Google-fiókkal, nyissa meg a vállalkozás profilját a Google Keresőben, és válassza a Profil szerkesztése lehetőséget. Módosítsa a szükséges adatokat, majd mentse el őket. A Google ellenőrizheti a módosításokat, egyes esetekben pedig előbb igazolás szükséges.' },
   { question: 'Ingyenes a Google Cégprofil létrehozása?', answer: 'Igen. A profil hozzáadása és igénylése díjmentes. Ha szakembert bíz meg a munkával, az ő szolgáltatásáért fizethet, nem a Google-regisztráció kötelező díját fizeti.' },
   { question: 'A Google Cégem és a Google Cégprofil ugyanaz?', answer: 'A Google Cégem a korábbi elnevezés. A jelenlegi szolgáltatást Google Cégprofilnak, angolul Google Business Profile-nak hívják.' },
   { question: 'Kell hozzá Gmail-cím?', answer: 'Google-fiók szükséges. Ez meglévő, más szolgáltatónál használt e-mail-címmel is létrehozható; nem kötelező új Gmail-címet nyitni.' },
@@ -45,10 +47,11 @@ const related = [
   { href: '/hu/tudastar/google-cegprofil-kategoria-valasztas/', title: 'Melyik kategóriát válassza?', description: 'A fő és további kategóriák szerepe.' },
 ] as const
 const sources = [
+  { href: 'https://support.google.com/business/answer/3039617?hl=hu', label: 'Google: a Cégprofil szerkesztése' },
   { href: 'https://support.google.com/business/answer/2911778?hl=hu', label: 'Google: profil hozzáadása vagy igénylése' },
   { href: 'https://support.google.com/business/answer/7107242?hl=hu', label: 'Google: a vállalkozás igazolása' },
   { href: 'https://support.google.com/business/answer/13763036?hl=en', label: 'Google: jogosultság és tulajdonjog' },
 ] as const
 export default function BusinessProfileCreationGuide() {
-  return <WebsiteGuidePage slug={slug} title={title} description={description} datePublished={datePublished} readTime="6 perc" introduction="Rákeres a saját vállalkozására, és nem találja az adatlapot. Vagy megtalálja, csak éppen nem tudja szerkeszteni. A két helyzethez más lépés kell. Ez az útmutató segít eldönteni, honnan induljon a Google Cégprofil létrehozásával vagy igénylésével." sections={sections} questions={questions} related={related} sources={sources} service={{ title: 'A profil megvan, de több helyi érdeklődőt szeretne?', description: 'A Google Térkép szolgáltatásunk a meglévő helyi jelenlét fejlesztéséről szól. A pontos feladatot, mérést, díjakat és feltételeket a szolgáltatás oldalán találja.', href: '/hu/google-terkep-top-3/', label: 'A helyi Google-szolgáltatás részletei' }} contactTitle="Írja meg, hol akadt el a cégprofiljával." contactDescription="Küldje el a vállalkozás nevét, a települést és a profil linkjét, ha van. Jelszót vagy igazolási kódot ne küldjön. Tamás személyesen válaszol a megkeresésére." />
+  return <WebsiteGuidePage slug={slug} title={title} description={description} datePublished={datePublished} dateModified={dateModified} readTime="6 perc" introduction="Rákeres a saját vállalkozására, és nem találja az adatlapot. Vagy megtalálja, csak éppen nem tudja szerkeszteni. A két helyzethez más lépés kell. Ez az útmutató segít eldönteni, honnan induljon a Google Cégprofil létrehozásával vagy igénylésével." sections={sections} questions={questions} related={related} sources={sources} service={{ title: 'A profil megvan, de több helyi érdeklődőt szeretne?', description: 'A Google Térkép szolgáltatásunk a meglévő helyi jelenlét fejlesztéséről szól. A pontos feladatot, mérést, díjakat és feltételeket a szolgáltatás oldalán találja.', href: '/hu/google-terkep-top-3/', label: 'A helyi Google-szolgáltatás részletei' }} contactTitle="Írja meg, hol akadt el a cégprofiljával." contactDescription="Küldje el a vállalkozás nevét, a települést és a profil linkjét, ha van. Jelszót vagy igazolási kódot ne küldjön. Tamás személyesen válaszol a megkeresésére." />
 }
