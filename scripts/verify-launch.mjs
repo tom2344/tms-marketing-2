@@ -240,7 +240,10 @@ const profileGuide = publicPageHtml.get('/hu/tudastar/google-cegprofil-letrehoza
 assert.ok(profileGuide.includes('"datePublished":"2026-10-31"'), 'New guide publication date must be accurate')
 assert.ok(profileGuide.includes('support.google.com/business/answer/2911778'), 'Setup guide must cite the official instructions')
 const priceGuide = publicPageHtml.get('/hu/tudastar/weboldal-keszites-arak-2026/')
-assert.ok(priceGuide.includes('"datePublished":"2026-10-08"') && priceGuide.includes('"dateModified":"2026-12-21"'), 'Pricing guide must preserve publication date and record its revision')
+assert.ok(priceGuide.includes('"datePublished":"2026-10-08"') && priceGuide.includes('"dateModified":"2026-12-22"'), 'Pricing guide must preserve publication date and record its revision')
 assert.ok(priceGuide.includes('<caption') && priceGuide.includes('scope="col"') && priceGuide.includes('scope="row"'), 'Package comparison needs accessible table labels')
+
+assert.ok(profileGuide.includes('href="/hu/tudastar/google-cegprofil-optimalizalas/"') && profileGuide.includes('href="/hu/google-terkep-top-3/"'), 'Profile guide must link to the optimization guide and service')
+assert.ok(priceGuide.includes('href="/hu/weboldal-felujitas/"'), 'Pricing guide must link to the renovation service')
 
 console.log('Launch verification passed:', { baseUrl, routes: ['/', '/hu', ...publicPages, '/en/', '/nem-letezo-oldal/', '/robots.txt', '/sitemap.xml'] })

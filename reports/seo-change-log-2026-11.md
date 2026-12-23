@@ -59,3 +59,12 @@
 ## 2027-01-02 — Adviser or agency question
 
 - Added a direct answer and service link to the marketing partner guide. Hungarian Search Console showed impressions for a question comparing an SEO adviser with an agency. Review page queries, clicks and enquiries after several weeks. The reporting sample is small.
+
+
+## 2026-12-22 — Contextual links from existing guides
+
+- Hungary Web Search, Nov 23–Dec 20 vs Oct 26–Nov 22: 209 vs 303 impressions, 3 vs 6 clicks, CTR 1.4% vs 2.0%, average position 34.4 vs 28.0.
+- “google cégprofil” mapped to /hu/tudastar/google-cegprofil-letrehozasa/: 17 vs 40 impressions, 0 clicks, current average position 68.9 vs 25.0. Added links from the final section to the optimization guide and Top 3 service.
+- “weboldal készítés árak” mapped to /hu/tudastar/weboldal-keszites-arak-2026/: 12 impressions, 0 clicks, position 38.9. Added a contextual link to the renovation service. “weboldal felújítás” had 6 impressions and position 90.5 on /hu/weboldal-felujitas/. Its existing page already covers scope and contact, so no copy change there.
+- Updated modification dates for the two edited guides and added local launch checks. TypeScript, lint, mocked lead tracking, production build and local launch verification passed. No live form was submitted.
+- Review before publishing. Compare the same country, search type and page/query filters after 28 days. Small samples do not establish stable ranks or causation. Track genuine enquiries separately.

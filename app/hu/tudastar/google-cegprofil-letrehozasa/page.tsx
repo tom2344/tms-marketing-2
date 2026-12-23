@@ -4,7 +4,7 @@ const slug = 'google-cegprofil-letrehozasa'
 const title = 'Google Cégprofil létrehozása: útmutató vállalkozóknak'
 const description = 'Google Cégem létrehozása érthetően: meglévő profil keresése, jogosultság, adatok, igazolás és hozzáférés. Hivatalos Google-forrásokkal.'
 const datePublished = '2026-10-31'
-const dateModified = '2026-12-21'
+const dateModified = '2026-12-22'
 export const metadata = websiteGuideMetadata({ slug, title, description, datePublished, dateModified })
 
 const sections = [
@@ -31,6 +31,9 @@ const sections = [
   { eyebrow: '5. Hozzáférés és következő lépés', title: 'A profil maradjon az Ön kezében.', paragraphs: [
     'Ha később más segít a munkában, megfelelő profilhozzáférést adjon neki a saját Google-jelszava helyett. A tulajdonosi szerepet, a feladatokat és az esetleges díjat előre tisztázzák.',
     'A profil létrehozása után nézze át a kategóriát, a területet és az ügyfél számára látható adatokat. Ehhez a kapcsolódó ellenőrzőlista és a részletes beállítási útmutatók adnak segítséget. A regisztráció önmagában nem jelent első helyet a Térképen.',
+  ], links: [
+    { href: '/hu/tudastar/google-cegprofil-optimalizalas/', label: 'Google Cégprofil optimalizálás: mit ellenőrizzen a meglévő adatlapon?' },
+    { href: '/hu/google-terkep-top-3/', label: 'Google Térkép Top 3: szolgáltatás és feltételek' },
   ] },
 ] as const
 const questions = [

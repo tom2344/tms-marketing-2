@@ -3,7 +3,7 @@ import { WebsiteGuidePage, websiteGuideMetadata } from '@/components/website-gui
 const slug = 'weboldal-keszites-arak-2026'
 const title = 'Weboldal készítés árak 2026: mit kap a pénzéért?'
 const description = 'Honlapkészítés árak konkrét csomagokkal: Starter 160.000–200.000 Ft, Premium 250.000 Ft-tól. Terjedelem, külön költségek és ajánlat-ellenőrzőlista.'
-const dateModified = '2026-12-21'
+const dateModified = '2026-12-22'
 export const metadata = websiteGuideMetadata({ slug, title, description, dateModified })
 
 const sections = [
@@ -49,6 +49,7 @@ const sections = [
       'Kérdezzen rá arra is, kinek a nevén lesz a domain, ki fér hozzá a fiókokhoz, és milyen költséggel jár egy később kért új funkció. Az ajánlatban a fizetendő végösszegnek és az áfakezelésnek is szerepelnie kell.',
       'A keresőbarát felépítés a weboldal alapja. A későbbi Google-helyezés és ügyfélszerzés függ a kereslettől, a versenytől és a tartalomtól is. A technikai alapok önmagukban nem jelentenek biztos első helyet.',
     ],
+    links: [{ href: '/hu/weboldal-felujitas/', label: 'Meglévő weboldalt újítana fel? Nézze meg a felújítás menetét.' }],
   },
   {
     eyebrow: 'Ajánlatok összehasonlítása', title: 'Ezt az öt kérdést tegye fel, mielőtt választ.',

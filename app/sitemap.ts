@@ -9,8 +9,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const websiteServiceModified = new Date('2026-12-21')
   const businessProfileGuideModified = new Date('2026-11-07')
   const bestCreatorGuideModified = new Date('2026-12-21')
+  const profileCreationModified = new Date('2026-12-22')
   const acquisitionContentModified = new Date('2026-10-31')
-  const websitePricingGuideModified = new Date('2026-12-21')
+  const websitePricingGuideModified = new Date('2026-12-22')
 
   return [
     { url: `${siteUrl}/hu/`, lastModified: homepageModified, changeFrequency: 'weekly', priority: 1 },
@@ -18,7 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/hu/weboldal-keszites-budapest/`, lastModified: websiteServiceModified, changeFrequency: 'monthly', priority: 0.9 },
     { url: `${siteUrl}/hu/weboldal-felujitas/`, lastModified: acquisitionContentModified, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${siteUrl}/hu/tudastar/`, lastModified: acquisitionContentModified, changeFrequency: 'weekly', priority: 0.7 },
-    { url: `${siteUrl}/hu/tudastar/google-cegprofil-letrehozasa/`, lastModified: acquisitionContentModified, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${siteUrl}/hu/tudastar/google-cegprofil-letrehozasa/`, lastModified: profileCreationModified, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${siteUrl}/hu/tudastar/google-terkep-rangsorolas/`, lastModified, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${siteUrl}/hu/tudastar/google-cegprofil-optimalizalas/`, lastModified: businessProfileGuideModified, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${siteUrl}/hu/tudastar/organikus-talalat-vagy-google-terkep/`, lastModified, changeFrequency: 'monthly', priority: 0.7 },

@@ -23,6 +23,7 @@ type GuideSection = {
   title: string
   paragraphs: readonly string[]
   points?: readonly string[]
+  links?: readonly { href: string; label: string }[]
   table?: { caption: string; columns: readonly string[]; rows: readonly (readonly string[])[] }
 }
 
@@ -113,6 +114,7 @@ export function WebsiteGuidePage({
                       {section.points.map(point => <li key={point} className="rounded-2xl border border-border bg-card p-5 text-base text-foreground">{point}</li>)}
                     </ul>
                   )}
+                  {section.links && <div className="flex flex-col items-start gap-2 text-base">{section.links.map(link => <Link key={link.href} href={link.href} className="text-primary underline underline-offset-4">{link.label}</Link>)}</div>}
                   {section.table && <div className="overflow-x-auto rounded-xl border border-border focus-visible:outline-2 focus-visible:outline-primary" role="region" aria-label={section.table.caption} tabIndex={0}><table className="w-full min-w-[32rem] text-left text-base"><caption className="bg-card p-5 text-left font-semibold text-foreground">{section.table.caption}</caption><thead className="bg-muted text-foreground"><tr>{section.table.columns.map(column => <th key={column} scope="col" className="p-4 font-bold">{column}</th>)}</tr></thead><tbody>{section.table.rows.map((row, rowIndex) => <tr key={rowIndex} className="border-t border-border bg-card">{row.map((cell, index) => index === 0 ? <th key={index} scope="row" className="p-4 font-semibold text-foreground">{cell}</th> : <td key={index} className="p-4 align-top">{cell}</td>)}</tr>)}</tbody></table></div>}
                 </div>
               </div>
