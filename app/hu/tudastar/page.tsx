@@ -31,7 +31,7 @@ const collectionData = {
     { '@type': 'Article', url: `${canonicalUrl}google-cegprofil-kategoria-valasztas/`, headline: 'Google Cégprofil-kategória választása lépésről lépésre' },
     { '@type': 'Article', url: `${canonicalUrl}szolgaltatasi-terulet-beallitas/`, headline: 'Google Cégprofil szolgáltatási terület beállítása' },
     { '@type': 'Article', url: `${canonicalUrl}helyi-helyezesmero-racs/`, headline: 'Helyi helyezésmérő rács: mit mutat és hogyan mérünk?' },
-    { '@type': 'Article', url: `${canonicalUrl}weboldal-keszites-arak-2026/`, headline: 'Weboldal készítés árak 2026: mit kap a pénzéért?' },
+    { '@type': 'Article', url: `${canonicalUrl}weboldal-keszites-arak-2026/`, headline: 'Weboldal készítés árak: Starter és Premium csomagok' },
     { '@type': 'Article', url: `${canonicalUrl}google-cegprofil-letrehozasa/`, headline: 'Google Cégprofil létrehozása: útmutató vállalkozóknak' },
     { '@type': 'Article', url: `${canonicalUrl}egyoldalas-vagy-tobboldalas-weboldal/`, headline: 'Egyoldalas vagy többoldalas weboldal: melyik a jobb választás?' },
     { '@type': 'Article', url: `${canonicalUrl}mennyi-ido-alatt-keszul-el-egy-weboldal/`, headline: 'Mennyi idő alatt készül el egy céges weboldal?' },
@@ -70,7 +70,7 @@ export default function KnowledgeHubPage() {
           <div className="site-shell flex flex-col gap-10">
             <SectionHeading eyebrow="Weboldal-készítés" title="Döntések az ajánlatkérés előtt." description="Árak, oldalstruktúra, ütemezés, keresőbarát alapok és egy gyakorlati előkészítési ellenőrzőlista." />
             <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-              <ArticleCard href="/hu/tudastar/weboldal-keszites-arak-2026/" title="Weboldal készítés árak 2026" description="Konkrét csomagok, összehasonlító táblázat és a későbbi költségek." />
+              <ArticleCard href="/hu/tudastar/weboldal-keszites-arak-2026/" title="Weboldal készítés árak" description="Konkrét csomagok, összehasonlító táblázat és a későbbi költségek." />
               <ArticleCard href="/hu/weboldal-felujitas/" title="Weboldal felújítás és korszerűsítés" description="Mikor érdemes megtartani a meglévő alapokat, és mikor újratervezni az oldalt?" />
               <ArticleCard href="/hu/tudastar/egyoldalas-vagy-tobboldalas-weboldal/" title="Egyoldalas vagy többoldalas weboldal?" description="Mikor elég egy bemutatkozó oldal, és mikor szükségesek külön aloldalak?" />
               <ArticleCard href="/hu/tudastar/mennyi-ido-alatt-keszul-el-egy-weboldal/" title="Mennyi idő alatt készül el?" description="Munkafázisok, irányadó idő és a leggyakoribb késések." />

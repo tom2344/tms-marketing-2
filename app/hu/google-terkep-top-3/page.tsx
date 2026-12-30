@@ -105,7 +105,7 @@ export default function GoogleMapsTopThreePage() {
             <div className="rounded-2xl border border-border bg-background p-7 lg:p-9">
               <p className="eyebrow">Mérés</p>
               <h2 className="mt-4 font-serif text-4xl">Mit jelent a Top 3?</h2>
-              <p className="mt-5 leading-relaxed text-muted-foreground">Top 3 helyezést a Google Térkép találatai között azokra a keresésekre, amelyeket az ügyfelei valóban beírnak, a szolgáltatási területén belül. A keresőkifejezéseket és a területet kezdés előtt közösen meghatározzuk és írásban rögzítjük.</p>
+              <p className="mt-5 leading-relaxed text-muted-foreground">Top 3 helyezést a Google Térkép találatai között azokra a keresésekre, amelyeket az ügyfelei valóban beírnak, a szolgáltatási területén belül. A fő keresőkifejezést és a területet kezdés előtt közösen meghatározzuk és írásban rögzítjük.</p>
               <p className="mt-4 leading-relaxed text-muted-foreground">A helyezések a kereső tartózkodási helyétől függhetnek, ezért a mérési pontok és az ellenőrzés módja a megállapodás része.</p>
             </div>
             <div className="rounded-2xl border border-primary/30 bg-accent/40 p-7 lg:p-9">

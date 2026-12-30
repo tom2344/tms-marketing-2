@@ -44,7 +44,7 @@ const questions = [
 ] as const
 
 const related = [
-  { href: '/hu/tudastar/weboldal-keszites-arak-2026/', title: 'Weboldal-készítés árak 2026-ban', description: 'Mi határozza meg a csomag és a végleges ajánlat összegét?' },
+  { href: '/hu/tudastar/weboldal-keszites-arak-2026/', title: 'Weboldal-készítés árak', description: 'Mi határozza meg a csomag és a végleges ajánlat összegét?' },
   { href: '/hu/tudastar/keresobarat-weboldal-mit-jelent/', title: 'Mit jelent a keresőbarát weboldal?', description: 'Technikai alapok, tartalom és hitelesség közérthetően.' },
 ] as const
 

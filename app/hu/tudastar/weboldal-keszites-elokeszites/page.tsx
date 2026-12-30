@@ -46,7 +46,7 @@ const questions = [
 
 const related = [
   { href: '/hu/tudastar/mennyi-ido-alatt-keszul-el-egy-weboldal/', title: 'Mennyi idő alatt készül el egy weboldal?', description: 'Mely előkészületek segítik a kiszámítható ütemezést?' },
-  { href: '/hu/tudastar/weboldal-keszites-arak-2026/', title: 'Weboldal-készítés árak 2026-ban', description: 'Mely döntések és funkciók befolyásolják a végleges ajánlatot?' },
+  { href: '/hu/tudastar/weboldal-keszites-arak-2026/', title: 'Weboldal-készítés árak', description: 'Mely döntések és funkciók befolyásolják a végleges ajánlatot?' },
 ] as const
 
 export default function WebsitePreparationGuidePage() {

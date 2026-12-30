@@ -1,9 +1,9 @@
 import { WebsiteGuidePage, websiteGuideMetadata } from '@/components/website-guide-page'
 
 const slug = 'weboldal-keszites-arak-2026'
-const title = 'Weboldal készítés árak 2026: mit kap a pénzéért?'
+const title = 'Weboldal készítés árak: Starter és Premium csomagok'
 const description = 'Honlapkészítés árak konkrét csomagokkal: Starter 160.000–200.000 Ft, Premium 250.000 Ft-tól. Terjedelem, külön költségek és ajánlat-ellenőrzőlista.'
-const dateModified = '2026-12-22'
+const dateModified = '2026-12-30'
 export const metadata = websiteGuideMetadata({ slug, title, description, dateModified })
 
 const sections = [
